@@ -1,0 +1,6 @@
+{
+  "name": "RETROBOX",
+  "description": "Central independente de jogos retrô com suporte a pendrive USB via SAF, controle DualShock 4 Bluetooth e arquitetura Libretro JNI/NDK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">RETROBOX</string>
+    <string name="app_subtitle">Central Retrô Independente</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_consoles">Consoles</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_usb">Pendrive USB</string>
+    <string name="nav_controller">Controle DS4</string>
+    <string name="nav_engines">Motores NDK</string>
+    <string name="nav_settings">Configurações</string>
+</resources>
